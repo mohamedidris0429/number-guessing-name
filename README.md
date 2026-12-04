@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Number Guessing Game — Python + Streamlit
 
 **SIR ISAAC NEWTON COLLEGE OF ENGINEERING AND TECHNOLOGY**
@@ -93,3 +94,6 @@ score = base points × remaining attempts + max(0, 120 − elapsed seconds) × 2
 - `data/scores.json` is updated only when a score beats the stored record, and it is
   written through a temporary file so the record is not lost on a crash.
 - Invalid input (text, empty, 0 or out of range) is rejected without using an attempt.
+=======
+# number-guessing-name
+>>>>>>> origin/main
